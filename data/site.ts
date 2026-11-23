@@ -16,7 +16,6 @@ export const siteContent = {
     ["Facebook", "https://www.facebook.com/coolbreezemusiclabel"],
     ["Threads", "https://www.threads.net/@coolbreezemusiclabel"],
     ["YouTube", "https://www.youtube.com/@coolbreezerecords"],
-    ["X", "https://x.com/recordscool"],
     ["SoundCloud", "https://soundcloud.com/coolbreezerecords"],
     ["Beatport", "https://www.beatport.com/label/cool-breeze/77168"],
   ],

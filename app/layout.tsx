@@ -6,6 +6,8 @@ import "./globals.css";
 
 const defaultShareImage = `/share/${featuredRelease.slug}`;
 const defaultShareImageAlt = `${featuredRelease.title} by ${featuredRelease.artist} — Cool Breeze Records`;
+const defaultDescription =
+  "Fall Breeze 2026 is out now at Cool Breeze Records. Listen or buy the latest Z8phyR release, explore the catalog, and find label updates.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://coolbreezerecords.com"),
@@ -13,8 +15,7 @@ export const metadata: Metadata = {
     default: "Cool Breeze Records",
     template: "%s — Cool Breeze Records",
   },
-  description:
-    `${siteContent.season.name} at Cool Breeze Records: new releases, the label catalog, updates, and direct listening links.`,
+  description: defaultDescription,
   applicationName: "Cool Breeze Records",
   icons: {
     icon: "/brand/cool-breeze-mark.png",
@@ -22,8 +23,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Cool Breeze Records",
-    description:
-      `${siteContent.season.name}: new releases, the label catalog, updates, and direct listening links.`,
+    description: defaultDescription,
     url: "https://coolbreezerecords.com",
     siteName: "Cool Breeze Records",
     locale: "en_US",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Cool Breeze Records",
-    description: `${siteContent.season.name}: new releases, the label catalog, updates, and direct listening links.`,
+    description: defaultDescription,
     images: [
       {
         url: defaultShareImage,
