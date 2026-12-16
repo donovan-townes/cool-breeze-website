@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
-import { SeasonalFallingLeaves } from "@/components/seasonal-falling-leaves";
-import { featuredRelease } from "@/data/releases";
+import { SeasonalSnowfall } from "@/components/seasonal-snowfall";
+import { featuredRelease, getReleaseDescription } from "@/data/releases";
 import { siteContent } from "@/data/site";
 import "./globals.css";
 
 const defaultShareImage = `/share/${featuredRelease.slug}`;
 const defaultShareImageAlt = `${featuredRelease.title} by ${featuredRelease.artist} — Cool Breeze Records`;
 const defaultDescription =
-  "Fall Breeze 2026 is out now at Cool Breeze Records. Listen or buy the latest Z8phyR release, explore the catalog, and find label updates.";
+  getReleaseDescription(featuredRelease) ??
+  "Explore the latest release and catalog from Cool Breeze Records.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://coolbreezerecords.com"),
@@ -54,7 +55,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body>
-        {siteContent.season.effect === "falling-leaves" && <SeasonalFallingLeaves />}
+        {siteContent.season.effect === "snowfall" && <SeasonalSnowfall />}
         {children}
       </body>
     </html>

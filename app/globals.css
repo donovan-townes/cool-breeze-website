@@ -1,16 +1,16 @@
 :root {
   --ink: #272420;
   --logo-ink: #272420;
-  --deep: #793819;
-  --breeze: #ae4126;
-  --rust: #ae4126;
-  --amber: #c87935;
-  --haze: #c77d45;
-  --silver: #d7b8a1;
-  --foam: #eeccb2;
-  --paper: #f7e2d0;
-  --white: #fffaf6;
-  --black: #181512;
+  --deep: #26343e;
+  --breeze: #678b9d;
+  --rust: #678b9d;
+  --amber: #7c160b;
+  --haze: #bbb8b2;
+  --silver: #c3d6f0;
+  --foam: #e0e5f0;
+  --paper: #e0e5f0;
+  --white: #f7fbff;
+  --black: #001a23;
   --page: min(92vw, 1240px);
 }
 
@@ -58,9 +58,9 @@ input {
   min-height: 100svh;
   overflow: hidden;
   background:
-    radial-gradient(circle at 82% 26%, rgba(200, 121, 53, 0.2), transparent 25%),
-    radial-gradient(circle at 10% 96%, rgba(174, 65, 38, 0.13), transparent 34%),
-    linear-gradient(145deg, #171411 0%, #28201a 68%, #3b2116 100%);
+    radial-gradient(circle at 82% 26%, rgba(103, 139, 157, 0.28), transparent 27%),
+    radial-gradient(circle at 10% 96%, rgba(195, 214, 240, 0.12), transparent 36%),
+    linear-gradient(145deg, #001a23 0%, #26343e 68%, #19364e 100%);
   color: var(--white);
 }
 
@@ -73,7 +73,7 @@ input {
   width: var(--page);
   min-height: 112px;
   margin-inline: auto;
-  border-bottom: 1px solid rgba(238, 204, 178, 0.25);
+  border-bottom: 1px solid rgba(224, 229, 240, 0.25);
 }
 
 .site-logo {
@@ -140,7 +140,7 @@ input {
   left: 43%;
   width: 11rem;
   height: 120%;
-  background: linear-gradient(180deg, rgba(238, 204, 178, 0.82), rgba(199, 125, 69, 0));
+  background: linear-gradient(180deg, rgba(224, 229, 240, 0.82), rgba(103, 139, 157, 0));
   filter: blur(18px);
   opacity: 0.22;
   pointer-events: none;
@@ -255,23 +255,43 @@ input {
   }
 }
 
-.hero-leaves {
+.seasonal-snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.winter-snowflakes {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.winter-snowflakes__flake {
   position: absolute;
-  top: 12%;
-  right: -2rem;
+  display: block;
+  aspect-ratio: 1;
+  background: var(--flake-color, var(--foam));
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+  -webkit-mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+}
+
+.hero-snowflakes {
+  position: absolute;
+  top: 6%;
+  right: -7rem;
   z-index: 1;
-  width: min(42vw, 40rem);
-  opacity: 0.2;
-  transform: rotate(-5deg);
-}
-
-.hero-leaves .autumn-leaves__item--main,
-.hero-leaves .autumn-leaves__item--three {
-  --leaf-color: var(--rust);
-}
-
-.hero-leaves .autumn-leaves__item--five {
-  --leaf-color: var(--foam);
+  width: min(45vw, 44rem);
+  opacity: 0.14;
+  transform: rotate(7deg);
+  --flake-color: var(--foam);
 }
 
 .hero-grid {
@@ -287,7 +307,7 @@ input {
 
 .eyebrow {
   margin: 0 0 1.5rem;
-  color: #d69a69;
+  color: var(--silver);
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -305,7 +325,7 @@ input {
 .season-chip {
   display: inline-flex;
   margin-bottom: 1.7rem;
-  border: 1px solid rgba(238, 204, 178, 0.38);
+  border: 1px solid rgba(224, 229, 240, 0.38);
   color: var(--foam);
   font-size: 0.68rem;
   font-weight: 700;
@@ -318,7 +338,7 @@ input {
 }
 
 .season-chip span + span {
-  border-left: 1px solid rgba(238, 204, 178, 0.38);
+  border-left: 1px solid rgba(224, 229, 240, 0.38);
   color: var(--haze);
 }
 
@@ -390,7 +410,7 @@ input {
 .button--light:focus-visible {
   border-color: var(--amber);
   background: var(--amber);
-  color: var(--black);
+  color: var(--white);
 }
 
 .button--ghost:hover,
@@ -404,8 +424,8 @@ input {
   display: block;
   width: min(100%, 620px);
   justify-self: end;
-  border: 1px solid rgba(238, 204, 178, 0.16);
-  box-shadow: 0 32px 100px rgba(15, 8, 3, 0.68);
+  border: 1px solid rgba(224, 229, 240, 0.16);
+  box-shadow: 0 32px 100px rgba(0, 11, 15, 0.68);
   transform: rotate(1.1deg);
   transition: transform 300ms ease;
 }
@@ -428,7 +448,7 @@ input {
   z-index: 3;
   display: flex;
   justify-content: space-between;
-  color: rgba(238, 204, 178, 0.58);
+  color: rgba(224, 229, 240, 0.62);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -442,7 +462,7 @@ input {
   background-color: var(--foam);
   background-image:
     radial-gradient(rgba(39, 36, 32, 0.12) 0.55px, transparent 0.75px),
-    radial-gradient(rgba(174, 65, 38, 0.09) 0.55px, transparent 0.75px);
+    radial-gradient(rgba(103, 139, 157, 0.14) 0.55px, transparent 0.75px);
   background-position: 0 0, 5px 6px;
   background-size: 9px 9px, 13px 13px;
 }
@@ -472,13 +492,14 @@ input {
   line-height: 1.28;
 }
 
-.season-story__leaves {
+.season-story__snowflakes {
   position: absolute;
-  right: -4rem;
-  bottom: -5rem;
-  width: min(58vw, 50rem);
-  opacity: 0.16;
-  transform: rotate(-6deg);
+  right: -7rem;
+  bottom: -9rem;
+  width: min(58vw, 52rem);
+  opacity: 0.11;
+  transform: rotate(-8deg);
+  --flake-color: var(--deep);
 }
 
 .section {
@@ -603,7 +624,7 @@ input {
 
 .release-meta .muted {
   margin-top: 0.25rem;
-  color: #785d4d;
+  color: #4f5f68;
   font-size: 0.9rem;
 }
 
@@ -613,7 +634,7 @@ input {
   justify-content: space-between;
   padding: 1.5rem;
   background:
-    linear-gradient(145deg, rgba(238, 204, 178, 0.08), rgba(174, 65, 38, 0.52)),
+    linear-gradient(145deg, rgba(224, 229, 240, 0.08), rgba(103, 139, 157, 0.52)),
     var(--ink);
   color: var(--foam);
 }
@@ -756,9 +777,9 @@ input {
   min-height: 100svh;
   padding: clamp(2rem, 6vw, 4.5rem) 1rem;
   background:
-    radial-gradient(circle at 20% 10%, rgba(200, 121, 53, 0.26), transparent 28rem),
-    radial-gradient(circle at 100% 88%, rgba(174, 65, 38, 0.2), transparent 24rem),
-    linear-gradient(180deg, #181512 0%, #311d14 100%);
+    radial-gradient(circle at 20% 10%, rgba(103, 139, 157, 0.3), transparent 28rem),
+    radial-gradient(circle at 100% 88%, rgba(195, 214, 240, 0.14), transparent 24rem),
+    linear-gradient(180deg, #001a23 0%, #26343e 100%);
   color: var(--foam);
 }
 
@@ -778,8 +799,8 @@ input {
   width: 100%;
   height: auto;
   border-radius: 50%;
-  filter: grayscale(1) sepia(0.72) saturate(1.15) hue-rotate(338deg) contrast(1.08);
-  box-shadow: 0 1rem 3rem rgba(15, 8, 3, 0.28);
+  filter: grayscale(1) sepia(0.16) saturate(1.2) hue-rotate(150deg) contrast(1.08);
+  box-shadow: 0 1rem 3rem rgba(0, 11, 15, 0.32);
 }
 
 .go-handle {
@@ -819,15 +840,15 @@ input {
   gap: 1rem;
   align-items: center;
   padding: 0.7rem;
-  border: 1px solid rgba(238, 204, 178, 0.32);
-  background: rgba(238, 204, 178, 0.08);
+  border: 1px solid rgba(224, 229, 240, 0.32);
+  background: rgba(224, 229, 240, 0.08);
   text-align: left;
   transition: background-color 180ms ease, transform 180ms ease;
 }
 
 .go-feature:hover,
 .go-feature:focus-visible {
-  background: rgba(238, 204, 178, 0.14);
+  background: rgba(224, 229, 240, 0.14);
   transform: translateY(-2px);
 }
 
@@ -879,8 +900,8 @@ input {
   justify-content: space-between;
   min-height: 4rem;
   padding: 0.9rem 1rem;
-  border: 1px solid rgba(238, 204, 178, 0.24);
-  background: rgba(24, 21, 18, 0.4);
+  border: 1px solid rgba(224, 229, 240, 0.24);
+  background: rgba(0, 26, 35, 0.42);
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -892,7 +913,7 @@ input {
 .go-links a:hover,
 .go-links a:focus-visible {
   border-color: var(--haze);
-  background: rgba(174, 65, 38, 0.2);
+  background: rgba(103, 139, 157, 0.24);
 }
 
 .go-newsletter {
@@ -1024,7 +1045,7 @@ input {
 
 .release-newsletter {
   padding-block: clamp(5rem, 10vw, 9rem);
-  background: #6c3118;
+  background: #26343e;
 }
 
 .release-newsletter-inner {
@@ -1105,10 +1126,10 @@ input {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(39, 36, 32, 0.12), rgba(39, 36, 32, 0.84)),
-    linear-gradient(180deg, rgba(174, 65, 38, 0.12), rgba(121, 56, 25, 0.48)),
-    url("/brand/breeze-texture.png") center / cover no-repeat;
-  filter: sepia(0.78) saturate(0.92) hue-rotate(338deg) brightness(0.8) contrast(1.05);
+    linear-gradient(90deg, rgba(0, 26, 35, 0.62), rgba(0, 26, 35, 0.84)),
+    linear-gradient(180deg, rgba(103, 139, 157, 0.04), rgba(38, 52, 62, 0.48)),
+    url("/season/winter/open-snow-field.png") center 62% / cover no-repeat;
+  filter: saturate(0.78) brightness(0.82) contrast(1.04);
   transform: scale(1.02);
 }
 
@@ -1171,6 +1192,15 @@ input {
   min-height: 8rem;
 }
 
+.kit-embed__loading {
+  margin: 0;
+  color: var(--haze);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .kit-embed .formkit-form {
   margin: 0 !important;
   width: 100% !important;
@@ -1203,7 +1233,7 @@ input {
   grid-template-columns: 1.2fr 0.8fr 0.8fr;
   gap: 2rem;
   padding: clamp(3rem, 6vw, 5rem) max(4vw, calc((100vw - 1240px) / 2));
-  background: #15120f;
+  background: #001a23;
   color: var(--foam);
 }
 
@@ -1238,8 +1268,9 @@ input {
 }
 
 a:focus-visible {
-  outline: 2px solid var(--amber);
-  outline-offset: 4px;
+  outline: 2px solid var(--frost);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px var(--deep);
 }
 
 @media (max-width: 900px) {
@@ -1272,7 +1303,7 @@ a:focus-visible {
     gap: 3rem;
   }
 
-  .hero-leaves {
+  .hero-snowflakes {
     width: 45vw;
   }
 
@@ -1317,11 +1348,11 @@ a:focus-visible {
     padding-block: 2rem 7.5rem;
   }
 
-  .hero-leaves {
+  .hero-snowflakes {
     top: 6%;
-    right: -7rem;
+    right: -5rem;
     width: 86vw;
-    opacity: 0.12;
+    opacity: 0.1;
   }
 
   .hero-art {
@@ -1354,11 +1385,11 @@ a:focus-visible {
     font-size: clamp(4.3rem, 22vw, 7rem);
   }
 
-  .season-story__leaves {
-    right: -3rem;
-    bottom: -2rem;
+  .season-story__snowflakes {
+    right: -5rem;
+    bottom: -5rem;
     width: 125vw;
-    opacity: 0.16;
+    opacity: 0.09;
     transform: rotate(-4deg);
   }
 

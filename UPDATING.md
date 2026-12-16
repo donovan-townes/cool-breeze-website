@@ -4,6 +4,7 @@ This is the repeatable process for Donovan or any coding agent making a site upd
 
 ## Before every update
 
+- [ ] Create or reuse the Website Change Register row and use its generated `CR-ID` in engineering work, commits, QA evidence, and deployment records.
 - [ ] Open this folder in a terminal.
 - [ ] Run `git status` and make sure you understand every existing change. Do not erase work that is already there.
 - [ ] Run `git pull --ff-only` to start from the current GitHub version.
@@ -14,9 +15,10 @@ This is the repeatable process for Donovan or any coding agent making a site upd
 - [ ] Open `data/site.ts`.
 - [ ] Change `season.name`, `season.period`, and `season.announcement`.
 - [ ] Open the `:root` block at the top of `app/globals.css` and replace the seasonal color values with the approved palette.
-- [ ] The current leaf silhouettes live in `public/season/fall`; their placement and motion live in the autumn-leaf block of `app/globals.css`.
-- [ ] If the visual motif changes, update `components/autumn-leaves.tsx` or replace it with the next season’s motif component.
-- [ ] Search for the old era name with `rg "Fall Breeze"` and review every result before replacing it.
+- [ ] The active Winter Breeze motifs live in `public/season/winter`; the approved source library remains in `06_Branding/04_Visual_Systems/Seasonal System/2026_Winter Breeze`.
+- [ ] The seasonal effect is selected in `data/site.ts`. Keep mobile density, pointer safety, and reduced-motion behavior when replacing `components/seasonal-snowfall.tsx`.
+- [ ] Keep `public/season/fall` and `components/autumn-leaves.tsx` available for future Fall Breeze programming; they are inactive during Winter Breeze.
+- [ ] Search for the old era name and review every result before replacing it. Historical release titles and URLs must remain intact.
 
 ## New release or catalog correction
 
@@ -44,7 +46,7 @@ This is the repeatable process for Donovan or any coding agent making a site upd
 ## Publish through GitHub and Vercel
 
 - [ ] Run `git status`, then stage the exact files you meant to change with `git add path/to/file`. Do not use a broad add command when unrelated work is present.
-- [ ] Commit with a plain description, for example `git commit -m "Launch Fall Breeze era"`.
+- [ ] Include the generated change ID in the commit, for example `git commit -m "CR-ID-37 activate Winter Breeze and CB2606"`.
 - [ ] Run `git push origin main` only after the update is approved for the live site.
 - [ ] Watch the new deployment in the Vercel project and wait for it to report success.
 - [ ] Open `https://coolbreezerecords.com` in a fresh/private window and repeat the critical checks.

@@ -7,6 +7,7 @@ export type Release = {
   releaseDate?: string;
   catalogNumber: string;
   description?: string;
+  availableDescription?: string;
   artwork?: string;
   listenUrl?: string;
   preorderDate?: string;
@@ -15,6 +16,24 @@ export type Release = {
 };
 
 export const releases: Release[] = [
+  {
+    slug: "im-alive-z8phyr-remix",
+    title: "i'm alive. (Z8phyR Remix)",
+    artist: "BRNDN D!AZ",
+    releaseType: "Single",
+    releaseDate: "2026-12-18",
+    catalogNumber: "CB2606",
+    description:
+      "Seven years after D!AZ remixed Z8phyR's Clouds of Tomorrow for Cool Breeze Records, the creative exchange comes full circle with Z8phyR's melodic progressive house interpretation of BRNDN D!AZ's “i'm alive.” Preorder now for December 18, 2026.",
+    availableDescription:
+      "Seven years after D!AZ remixed Z8phyR's Clouds of Tomorrow for Cool Breeze Records, the creative exchange comes full circle with Z8phyR's melodic progressive house interpretation of BRNDN D!AZ's “i'm alive.” Out now on Cool Breeze Records.",
+    artwork: "/releases/im-alive-z8phyr-remix.png",
+    listenUrl: "https://go.protonradio.com/r/rlOHllBMdYhhU",
+    preorderDate: "2026-12-14",
+    preorderOpensAt: "2026-12-14T00:00:00-06:00",
+    // Release-day activation: change this to "available" only after storefront verification.
+    status: "forthcoming",
+  },
   {
     slug: "fall-breeze-2026",
     title: "Fall Breeze 2026",
@@ -145,6 +164,18 @@ export const catalogReleases = releases.slice(1);
 
 export function getRelease(slug: string) {
   return releases.find((release) => release.slug === slug);
+}
+
+export function getReleaseDescription(release: Release) {
+  if (release.status === "available" && release.availableDescription) {
+    return release.availableDescription;
+  }
+
+  return release.description;
+}
+
+export function getReleaseStateLabel(release: Pick<Release, "status">) {
+  return release.status === "available" ? "Out Now" : "Arriving";
 }
 
 export function isReleaseActionLive(

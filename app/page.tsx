@@ -1,11 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
-import { AutumnLeaves } from "@/components/autumn-leaves";
 import { KitSignup } from "@/components/kit-signup";
 import { ReleaseAction } from "@/components/release-action";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { catalogReleases, featuredRelease, formatReleaseDate } from "@/data/releases";
+import { WinterSnowflakes } from "@/components/winter-snowflakes";
+import {
+  catalogReleases,
+  featuredRelease,
+  formatReleaseDate,
+  getReleaseStateLabel,
+} from "@/data/releases";
 import { siteContent } from "@/data/site";
 
 export default function HomePage() {
@@ -16,7 +21,7 @@ export default function HomePage() {
       <section className="hero-shell">
         <SiteHeader />
         <div className="hero-beam" aria-hidden="true" />
-        <AutumnLeaves className="hero-leaves" />
+        <WinterSnowflakes className="hero-snowflakes" count={8} seed={2606} />
         <div className="hero-grid page-width">
           <div className="hero-copy">
             <div className="season-chip">
@@ -29,7 +34,10 @@ export default function HomePage() {
             <p className="artist-name">{featuredRelease.artist}</p>
             <h1>{featuredRelease.title}</h1>
             {featuredRelease.subtitle && <p className="hero-subtitle">{featuredRelease.subtitle}</p>}
-            <p className="hero-status">{formatReleaseDate(featuredRelease.releaseDate)}</p>
+            <p className="hero-status">
+              {getReleaseStateLabel(featuredRelease)} <span>·</span>{" "}
+              {formatReleaseDate(featuredRelease.releaseDate)}
+            </p>
             <div className="button-row">
               <ReleaseAction release={featuredRelease} placement="home" />
               <a className="button button--ghost" href="#newsletter">
@@ -55,7 +63,7 @@ export default function HomePage() {
       </section>
 
       <section className="season-story" aria-labelledby="season-title">
-        <AutumnLeaves className="season-story__leaves" />
+        <WinterSnowflakes className="season-story__snowflakes" count={7} seed={202627} />
         <div className="season-story__inner page-width">
           <div>
             <p className="eyebrow eyebrow--dark">The current era · {siteContent.season.period}</p>

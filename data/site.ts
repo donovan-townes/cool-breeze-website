@@ -1,10 +1,10 @@
 export const siteContent = {
   season: {
-    name: "Fall Breeze",
-    period: "Autumn 2026",
-    effect: "falling-leaves",
+    name: "Winter Breeze",
+    period: "Winter 2026–27",
+    effect: "snowfall",
     announcement:
-      "Cool Breeze Records is officially in the Fall Breeze era—a seasonal chapter shaped by warmer tones, drifting leaves, and music made for the change in the air.",
+      "Winter Breeze 2026–27 brings crisp atmosphere, spacious composition, frosted texture, and melodic electronic music made for colder skies.",
   },
   newsletter: {
     name: "The Cool Breeze newsletter",

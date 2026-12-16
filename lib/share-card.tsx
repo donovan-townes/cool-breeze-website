@@ -46,8 +46,8 @@ export async function renderShareCard({ release }: ShareCardOptions) {
           width: "100%",
           height: "100%",
           display: "flex",
-          background: "#181512",
-          color: "#fffaf6",
+          background: "#001a23",
+          color: "#f7fbff",
           fontFamily: "Arial, Helvetica, sans-serif",
         }}
       >
@@ -56,7 +56,7 @@ export async function renderShareCard({ release }: ShareCardOptions) {
             width: 630,
             height: 630,
             display: "flex",
-            background: "#793819",
+            background: "#26343e",
             overflow: "hidden",
           }}
         >
@@ -78,8 +78,8 @@ export async function renderShareCard({ release }: ShareCardOptions) {
             display: "flex",
             flexDirection: "column",
             justifyContent: "space-between",
-            background: "#181512",
-            borderLeft: "10px solid #ae4126",
+            background: "#001a23",
+            borderLeft: "10px solid #678b9d",
           }}
         >
           <div style={{ display: "flex", flexDirection: "column" }}>
@@ -95,7 +95,7 @@ export async function renderShareCard({ release }: ShareCardOptions) {
                 style={{
                   marginLeft: 18,
                   display: "flex",
-                  color: "#eeccb2",
+                  color: "#e0e5f0",
                   fontSize: 19,
                   fontWeight: 700,
                   letterSpacing: "0.14em",
@@ -110,7 +110,7 @@ export async function renderShareCard({ release }: ShareCardOptions) {
               style={{
                 marginTop: 52,
                 display: "flex",
-                color: "#d7b8a1",
+                color: "#c3d6f0",
                 fontSize: 16,
                 fontWeight: 700,
                 letterSpacing: "0.17em",
@@ -143,7 +143,7 @@ export async function renderShareCard({ release }: ShareCardOptions) {
                   style={{
                     marginTop: 10,
                     display: "flex",
-                    color: "#eeccb2",
+                    color: "#bbb8b2",
                     fontSize: 25,
                     lineHeight: 1.15,
                   }}
@@ -155,7 +155,7 @@ export async function renderShareCard({ release }: ShareCardOptions) {
                 style={{
                   marginTop: 18,
                   display: "flex",
-                  color: "#c87935",
+                  color: "#678b9d",
                   fontSize: 29,
                   fontWeight: 700,
                 }}
@@ -171,13 +171,13 @@ export async function renderShareCard({ release }: ShareCardOptions) {
               display: "flex",
               alignItems: "flex-end",
               justifyContent: "space-between",
-              borderTop: "1px solid rgba(238, 204, 178, 0.35)",
+              borderTop: "1px solid rgba(224, 229, 240, 0.35)",
             }}
           >
             <div
               style={{
                 display: "flex",
-                color: "#fffaf6",
+                color: "#f7fbff",
                 fontSize: 20,
                 fontWeight: 700,
                 letterSpacing: "0.04em",
@@ -188,7 +188,7 @@ export async function renderShareCard({ release }: ShareCardOptions) {
             <div
               style={{
                 display: "flex",
-                color: "#d7b8a1",
+                color: "#c3d6f0",
                 fontSize: 15,
                 letterSpacing: "0.05em",
               }}

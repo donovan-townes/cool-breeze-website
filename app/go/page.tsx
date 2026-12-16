@@ -53,7 +53,11 @@ export default function GoPage() {
             style={{ height: "auto" }}
           />
           <span>
-            <small>{featuredRelease.status === "forthcoming" ? "Preorder now" : "Listen / buy"}</small>
+            <small>
+              {featuredRelease.status === "forthcoming"
+                ? "Preorder now"
+                : "Out Now · Listen / Buy"}
+            </small>
             <strong>{featuredRelease.title}</strong>
             <em>{featuredRelease.artist} · {formatReleaseDate(featuredRelease.releaseDate)}</em>
           </span>

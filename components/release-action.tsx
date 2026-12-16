@@ -51,7 +51,7 @@ export function ReleaseAction({ release, placement }: ReleaseActionProps) {
 
   if (isLive && release.listenUrl) {
     const label = release.status === "available"
-      ? placement === "release" ? "Listen / buy" : "Listen now"
+      ? "Listen / Buy"
       : "Preorder now";
 
     return (
