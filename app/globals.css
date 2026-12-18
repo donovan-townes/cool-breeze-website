@@ -81,7 +81,6 @@ input {
   align-items: center;
   width: 142px;
   height: 72px;
-  overflow: hidden;
 }
 
 .site-logo img {
@@ -1333,7 +1332,7 @@ a:focus-visible {
 
   .site-logo,
   .site-logo img {
-    width: 106px;
+    width: 100px;
   }
 
   .main-nav a:nth-child(4) {
