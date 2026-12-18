@@ -32,7 +32,7 @@ export const releases: Release[] = [
     preorderDate: "2026-12-14",
     preorderOpensAt: "2026-12-14T00:00:00-06:00",
     // Release-day activation: change this to "available" only after storefront verification.
-    status: "forthcoming",
+    status: "available",
   },
   {
     slug: "fall-breeze-2026",
